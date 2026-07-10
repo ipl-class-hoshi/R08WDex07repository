@@ -1,0 +1,44 @@
+@charset "utf-8";
+
+* {
+  color: #333333;
+}
+
+header {
+  background: #d7b6d5;
+}
+
+h1 {
+  font-size: 80px;
+  background-color: #ffe100;
+  border: 1px black solid;
+  width: 750px;
+}
+
+p {
+  color: #0066ae;
+}
+
+div {
+  font-size: 80px;
+  color: rgb(136, 24, 123);
+}
+
+/* クラス名がついたタグのセレクタの書き方 */
+/* クラス名だけで指定 */
+.morning {
+  color: #33aa66;
+  background-color: #b5f1cd;
+}
+
+/* タグとクラス名セットでの指定 */
+p.afternoon {
+  color: #f7872c;
+}
+
+/* id名がついたタグのセレクタの書き方 */
+#night {
+  color: blueviolet;
+  font-size: 48px;
+  font-weight: bold;
+}

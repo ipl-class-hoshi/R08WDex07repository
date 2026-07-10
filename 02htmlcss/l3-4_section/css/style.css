@@ -1,0 +1,44 @@
+@charset "utf-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    margin: 16px;
+}
+
+section {
+    width: 60vw;
+    height: 80vh;
+    background-color: #cb8ec4;
+
+    padding: 32px;
+    /* padding-top: 5px;
+  padding-right: 40px;
+  padding-bottom: 200px;
+  padding-left: 120px; */
+
+    margin: 0;
+    /* margin-top: 20px;
+  margin-right: 50px;
+  margin-bottom: 30px;
+  margin-left: 15px; */
+    border: 2px solid #000000;
+}
+
+h1 {
+    color: #fff;
+    padding: 16px;
+    background: #000;
+    width: 100%;
+}
+
+em {
+    font-weight: bold;
+}
+
+p {
+    font-weight: normal;
+}

@@ -1,0 +1,9 @@
+@charset "utf-8";
+
+img {
+    /* width: 300px;
+    height: 300px; */
+    width: 1200px;
+    max-width: 100%;
+    min-width: 520px;
+}
