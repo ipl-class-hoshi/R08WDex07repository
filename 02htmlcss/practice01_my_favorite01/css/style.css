@@ -1,0 +1,40 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 40px;
+    background-color: #f5ece4;
+    color: #4a4343;
+}
+
+h1 {
+    margin-bottom: 32px;
+    color: #444444;
+    border-left: solid 5px #444444;
+    padding-left: 16px;
+
+}
+
+section {
+    margin-bottom: 48px;
+    background-color: #fff;
+    padding: 32px 40px;
+}
+
+h2 {
+    margin-bottom: 8px;
+}
+
+img {
+    width: 400px;
+}
+
+p {
+    width: 400px;
+    font-size: 14px;
+}

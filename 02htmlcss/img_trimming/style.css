@@ -1,0 +1,54 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+img.trimming01 {
+    width: 600px;
+    height: 200px;
+    object-fit: cover;
+    object-position: 50% 85%;
+}
+
+/* ******************************** */
+/* トリミングのパターンその２
+ちょっと複雑なコードになっているので
+使ってみるのはHTMLとCSSにもう少し慣れてきてからのトライで全然大丈夫です
+（もちろん、さっそく使ってもOK）
+（でも、実際はPhosothopとかで画像切り抜いた方が早いかも）*/
+/* ******************************** */
+div.image-box {
+    background: #666666;
+    border: 1px solid #333333;
+    /* ↑ 確認用に、背景色と枠線をつけています。あとで消すなりコメントアウトするなり。 */
+
+    width: 600px;
+    height: 300px;
+
+    /* overflow: hidden; */
+    /* ↑これをコメントはずせば、切り抜きになる（divから外側は非表示に） */
+}
+
+img.trimming02 {
+    opacity: 0.5;
+    /* ↑状況が分かりやすいように、半透明にして確認してみています */
+    max-width: initial;
+    /* ↑ 最大値設定を解除 none 指定でもOK */
+    width: 800px;
+    /* ↑ 画像を好きな大きさに設定 */
+    position: relative;
+    /* 画像の位置調整 */
+    /* transform: translate(-50% -50%); */
+    /* ↑これを使うのでも可 */
+
+    /* top か bottom、left か right を使って、そこからどれぐらいずらすかを指定できる; */
+    bottom: 35%;
+    /* ↑下からどれぐらい動かす、の指定 */
+}
