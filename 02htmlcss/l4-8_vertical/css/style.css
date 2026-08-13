@@ -1,0 +1,49 @@
+@charset "utf-8";
+
+/* 全体の指定 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 共通設定 */
+div {
+    width: 100%;
+    padding: 1em;
+    background: #eee;
+}
+
+p {
+    width: 200px;
+    height: 200px;
+    background: #ff0;
+    color: #ef476f;
+
+}
+
+img {
+    vertical-align: middle;
+}
+
+span {
+    font-size: 20px;
+    vertical-align: middle;
+}
+
+/* ********** */
+/* flexの設定 */
+/* (flexに関する設定のみをここから下にあえて分けて書いてます) */
+
+
+p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* こういう書き方もできるけども */
+/* p {
+    text-align: center;
+    align-content: center;
+} */

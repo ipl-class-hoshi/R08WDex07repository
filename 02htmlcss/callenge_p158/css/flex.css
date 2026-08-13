@@ -1,0 +1,14 @@
+@charset "UTF-8";
+
+@media (width > 768px) {
+  ul.card_list {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 40px;
+  }
+
+  li {
+    margin-inline: unset;
+  }
+}

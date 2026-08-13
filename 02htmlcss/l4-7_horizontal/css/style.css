@@ -1,0 +1,38 @@
+@charset "utf-8";
+
+/* 全体の設定 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 共通設定 */
+div {
+    width: 100%;
+    padding: 1em;
+    background: #eee;
+}
+
+p {
+    width: 200px;
+    height: 200px;
+    background: #00c;
+    color: #fff;
+
+    /* pタグ（ブロック要素）を横方向の真ん中に */
+    margin-inline: auto;
+    /* margin:0 auto; */
+    /* margin-left: 0;
+    margin-right: 0; */
+
+    /* pタグの中にいるインライン要素を真ん中にする
+    （<span>タグのものとか文章だけとか） */
+    /* text-align: center; */
+}
+
+span {
+    /* これは効かない */
+    text-align: center;
+    color: #eeee33;
+}

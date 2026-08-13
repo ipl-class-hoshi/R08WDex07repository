@@ -1,0 +1,174 @@
+@charset "utf-8";
+
+/****** 基本設定 ******/
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.7;
+    color: #fefeff;
+    background-color: #3b5a6b;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/****** ヘッダー ******/
+header {
+    background-color: #fefeff;
+    color: #3b5a6b;
+    padding: 1em;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header img {
+    width: 200px;
+    margin-inline: auto;
+}
+
+/****** セクションの設定 ******/
+section {
+    padding: 2em 0 3em;
+}
+
+section#campaign {
+    background-color: #e3c235;
+}
+
+section#step-to-license {
+    background-color: #00b4b9;
+}
+
+section#signup-form {
+    background-color: #3b5a6b;
+}
+
+.wrapper {
+    width: 70%;
+    min-width: 640px;
+    margin-inline: auto;
+}
+
+section h2 {
+    font-size: 1.75em;
+    font-weight: bold;
+    border-bottom: 4px solid #fefeff;
+    margin-bottom: 1em;
+}
+
+/****** リストの設定 ******/
+ol li {
+    margin-left: 3em;
+    margin-bottom: 1em;
+}
+
+/****** テーブルの設定 ******/
+table {
+    width: 80%;
+    /* min-width: 512px; */
+    margin-inline: auto;
+    background-color: #fefeff;
+    color: #3b5a6b;
+    /* border-collapse: separate; */
+    border-spacing: 0;
+    border: 1px solid #3b5a6b;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 1em;
+    /* border: 1px solid #3b5a6b; */
+}
+th {
+    background-color: #b8dff3;
+    border-right: 1px solid #3b5a6b;
+    border-bottom: 1px solid #3b5a6b;
+}
+td {
+    border-bottom: 1px solid #3b5a6b;
+}
+
+/* trが最後の行の中のthとtdには、下線ボーダーを削除 */
+tr:last-of-type th,
+tr:last-of-type td {
+    border-bottom: none;
+}
+
+/****** フォームの設定 ******/
+form {
+    width: 80%;
+    margin-inline: auto;
+}
+
+form dt {
+    margin-bottom: 8px;
+}
+
+form dt:before {
+    content: '◆';
+    margin-right: 10px;
+}
+
+form dd {
+    margin-bottom: 40px;
+    margin-left: 0;
+}
+
+input {
+    width: 100%;
+    padding: 0.6em;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 8px;
+}
+
+input[type='radio'] {
+    width: 1em;
+    margin-right: 4px;
+    margin-left: 24px;
+}
+
+input[type='submit'] {
+    display: block;
+    width: 70%;
+    padding: 20px;
+    margin: 40px auto 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #00b4b9;
+}
+input[type='submit']:hover {
+    background-color: #b5f9fc;
+    color: #00b4b9;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+/****** フッター ******/
+footer {
+    background-color: #fefeff;
+    color: #3b5a6b;
+    padding: 1em;
+    text-align: center;
+}
+
+footer address {
+    font-style: normal;
+    margin-bottom: 1.5em;
+}

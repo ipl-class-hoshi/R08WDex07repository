@@ -1,0 +1,54 @@
+@charset "utf-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.gnav-wrap {
+  background: #1b9aaa;
+}
+
+.gnav-inner {
+  /* margin-left: auto; */
+  /* margin-right: auto; */
+  margin-inline: auto;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5em 1.5em;
+  align-items: center;
+}
+
+
+.gnav-logo {
+  font-size: 2em;
+  font-weight: bold;
+  color: #fff;
+}
+
+.gnav-list {
+  padding: 0;
+  display: flex;
+  text-align: center;
+  gap: 2em;
+}
+
+.gnav-inner li {
+  list-style: none;
+}
+
+.gnav-inner li a {
+  display: block;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.gnav-inner li span {
+  display: block;
+  font-size: 12px;
+  font-weight: normal;
+}

@@ -1,0 +1,165 @@
+@charset "UTF-8";
+
+/* 基本設定 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* レイアウト */
+body {
+  background: #eee;
+}
+
+h1 {
+  font-size: 1.5em;
+  color: #1b9aaa;
+  text-align: center;
+  margin: 40px 0 20px;
+}
+
+form {
+  width: 90%;
+  max-width: 800px;
+  background: #fff;
+  margin: 0 auto 40px;
+  padding: 40px 0;
+}
+
+dl {
+  /* margin: 0 auto; */
+  margin-inline: auto;
+  width: 500px;
+}
+
+.form-item {
+  display: flex;
+  margin-bottom: 40px;
+  justify-content: center;
+}
+
+dt {
+  width: 200px;
+}
+
+dd {
+  width: 300px;
+}
+
+/* 入力項目のデザイン */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  /* color: aqua; */
+  display: block;
+  width: 100%;
+  font-size: 16px;
+}
+
+/* プレイスホルダー（入力見本）の文字の色の調整 */
+input[type="text"]::placeholder {
+  color: #eee;
+}
+
+.form-submit {
+  text-align: center;
+}
+
+dt,
+dd,
+select,
+input,
+textarea {
+  color: #666;
+}
+
+dt::before {
+  content: "◆";
+  color: #1b9aaa;
+  padding-right: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  border: 1px solid #ccc;
+  background: #fff;
+  padding: 0.3em;
+}
+
+select {
+  height: 2em;
+}
+
+.label-radio {
+  margin-right: 2em;
+}
+
+input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  margin-right: 4px;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+input[type="submit"] {
+  background: #1b9aaa;
+  width: 200px;
+  padding: 0.5em;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+}
+
+/* PC表示のみの設定 */
+/* @media screen and (min-width:769px) */
+@media(width > 768px) {
+  input[type="submit"]:hover {
+    background: #147581;
+    cursor: pointer;
+  }
+}
+
+
+/* モバイル用CSS */
+/* @media screen and (max-width:768px) */
+@media (width <=768px) {
+  /* body {
+    background: #ffee66;
+  } */
+
+  .form-item {
+    display: block;
+    /* ↓display:flex; モードのままで縦並びにもできます */
+    /* flex-direction: column; */
+  }
+
+  form {
+    padding: 20px 0;
+  }
+
+  dl {
+    width: 90%;
+  }
+
+  dt,
+  dd {
+    width: 100%;
+  }
+
+  dt {
+    margin-bottom: 10px;
+  }
+
+  input[type="submit"] {
+    padding: 1em;
+  }
+
+}

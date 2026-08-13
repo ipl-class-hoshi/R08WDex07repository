@@ -1,0 +1,168 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Sawarabi+Gothic&display=swap');
+
+/* 基本設定 */
+*,
+*::before,
+*::after {
+  /* margin: 0; */
+  /* padding: 0; */
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #fff;
+}
+
+img {
+  display: block;
+  /* width: 100%; */
+}
+
+/* ヘッダー・メインビジュアル */
+header img {
+  width: 200px;
+  margin: 0 auto;
+}
+
+.mainvisual img,
+.promotion img {
+  width: 100%;
+}
+
+/* セクション共通設定 */
+section {
+  width: 100%;
+  padding: 40px 0 60px;
+}
+
+/* 各セクションの背景色 */
+
+/* 何番目の要素を指定→ セレクタ:nth-of-type(数字) */
+section:nth-of-type(1) {
+  background-color: #a68072;
+}
+
+section:nth-of-type(2) {
+  background-color: #6889a6;
+}
+
+section:nth-of-type(3) {
+  background-color: #010d26;
+}
+
+section:nth-of-type(4) {
+  background-color: #624a3b;
+}
+
+
+/* コンテンツの幅の調整 */
+.inner {
+  width: 70%;
+  margin: 0 auto;
+  /* ↑真ん中寄せ */
+}
+
+h2 {
+  margin-bottom: 30px;
+  border-bottom: 4px solid #fff;
+}
+
+
+
+/* 番号付きリスト */
+ol li {
+  margin-bottom: 10px;
+}
+
+/* テーブルタグ（料金表） */
+table {
+  width: 80%;
+  margin: 0 auto;
+  background-color: #fff;
+  border-spacing: 0;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 1em;
+  border: 1px solid #3d5a6d;
+}
+
+th {
+  background-color: #687c9f;
+}
+
+td {
+  color: #222;
+}
+
+/* フォーム */
+form {
+  /* background: #77ddbb; */
+  width: 80%;
+  margin: 0 auto;
+}
+
+form dt {
+  /* background-color: coral; */
+  margin-bottom: 20px;
+}
+
+form dt:before {
+  content: "◆";
+  margin-right: 10px;
+}
+
+form dd {
+  margin-bottom: 40px;
+  margin-left: 0;
+}
+
+input {
+  width: 100%;
+  padding: 0.5em;
+  font-size: 1.1em;
+  border: none;
+}
+
+input[type="radio"] {
+  width: 1em;
+  margin-right: 4px;
+  margin-left: 24px;
+}
+
+button[type="submit"] {
+  display: block;
+  width: 70%;
+  padding: 20px;
+  margin: 40px auto 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #ff8124;
+  /* border: none; */
+  /* border-radius: 20px; */
+}
+
+/* プロモーション画像の設定は
+メインビジュアルの時に一緒に設定済み */
+
+
+/* フッター */
+footer {
+  padding: 30px;
+  font-size: 0.9em;
+  text-align: center;
+  color: #666;
+
+}
+
+address {
+  margin-bottom: 10px;
+}
